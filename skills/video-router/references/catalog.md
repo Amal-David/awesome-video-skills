@@ -1,8 +1,6 @@
 # Curated upstream skill paths
 
-193 pinned paths from 41 repositories. These are linked, not vendored or runtime-certified. Mirrors and platform-specific duplicates were reduced; this is not a claim of exhaustive internet coverage.
-
-Use the CLI for family/capability retrieval. A missing license is not permission to copy a skill.
+194 pinned paths from 42 repositories. These are linked, not vendored or runtime-certified. Mirrors and platform-specific duplicates were reduced; this is not a claim of exhaustive internet coverage.', '', 'Use the CLI for family/capability retrieval. A missing license is not permission to copy a skill.
 
 ## Core
 
@@ -36,6 +34,7 @@ Use the CLI for family/capability retrieval. A missing license is not permission
 
 | Skill card | Focus | Portability | Repository license |
 | --- | --- | --- | --- |
+| [maestro-video](skills/acedatacloud--maestro-video.md) | Hosted production workflow for turning a brief and authorized reference media into a narrated captioned draft and following a revision as a separate task. | agent-portable | Apache-2.0 |
 | [comfyui-core](skills/artokun--comfyui-core.md) | ComfyUI plugin workflow for comfyui core; resolve its exact nodes and checkpoint versions. | platform-bound | MIT |
 | [director](skills/artokun--director.md) | ComfyUI plugin workflow for director; resolve its exact nodes and checkpoint versions. | platform-bound | MIT |
 | [ltx-director](skills/artokun--ltx-director.md) | ComfyUI plugin workflow for ltx director; resolve its exact nodes and checkpoint versions. | platform-bound | MIT |

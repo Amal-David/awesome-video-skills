@@ -4,7 +4,7 @@
 
 An agent-navigable catalog for generated footage, code-authored motion graphics, editing and finishing. Start with the task, narrow to a model version and provider, then load a compatible skill and its execution checklist.
 
-**193 pinned upstream skill paths · 41 repositories · 29 model/backend/workflow surfaces · 24 workflows · 11 original installable skills**
+**194 pinned upstream skill paths · 42 repositories · 29 model/backend/workflow surfaces · 24 workflows · 11 original installable skills**
 
 Research snapshot: **October 1, 2026**. Recent-model preference: **April 1–October 1, 2026**, with older capability-specific fallbacks retained. This is source-backed curation, not a model-quality leaderboard or certification of every upstream runtime.
 
@@ -118,4 +118,4 @@ The source audit also has a manual GitHub Actions workflow. It reports drift for
 
 GitHub and primary model/provider documents anchor the approved records. Hacker News, X/Twitter, Reddit and skill directories supplied discovery leads, with access gaps recorded in the [coverage report](research/coverage.md). Direct Reddit/X access was incomplete; secondary-only leads are labeled. This is broad curation, not a claim that every social post or every upstream runtime was inspected.
 
-All 193 selected upstream paths were verified against their recorded immutable commits. That is source integrity, not runtime or security certification. Model endpoints, upstream installations and rendered-video quality have not been benchmarked by this project. Third-party skill bodies and model weights are linked, not bundled. [Security](SECURITY.md) · [Attribution and licensing](NOTICE.md).
+All 194 selected upstream paths were verified against their recorded immutable commits. That is source integrity, not runtime or security certification. Model endpoints, upstream installations and rendered-video quality have not been benchmarked by this project. Third-party skill bodies and model weights are linked, not bundled. [Security](SECURITY.md) · [Attribution and licensing](NOTICE.md).
