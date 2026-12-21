@@ -1,5 +1,42 @@
 [
   {
+    "id": "acedatacloud--maestro-video",
+    "name": "maestro-video",
+    "kind": "workflow-skill",
+    "summary": "Hosted production workflow for turning a brief and authorized reference media into a narrated captioned draft and following a revision as a separate task.",
+    "families": [],
+    "capabilities": [
+      "text-to-video",
+      "reference-to-video"
+    ],
+    "portability": "agent-portable",
+    "requires": [
+      "acedatacloud-api-credential",
+      "hosted-media-processing"
+    ],
+    "curation_tier": "supporting",
+    "repository": "AceDataCloud/Skills",
+    "path": "skills/maestro-video/SKILL.md",
+    "revision": "d65cf80331171ccdb8a9eaa9d30059374f1a997d",
+    "blob_sha": "7413461ac2e53f1be9c9e3f14e157da696bb9e74",
+    "sha256": "b777eeb3e98dfa6c882cf6a0b8e76640bd8f061e0d9122e59ae95ccfb949ef75",
+    "url": "https://github.com/AceDataCloud/Skills/blob/d65cf80331171ccdb8a9eaa9d30059374f1a997d/skills/maestro-video/SKILL.md",
+    "repository_license": "Apache-2.0",
+    "declared_skill_license": "Apache-2.0",
+    "evidence": "path-and-metadata-inspected",
+    "checked_at": "2026-12-21",
+    "runtime_tested": false,
+    "warnings": [
+      "Hosted media processing requires an Ace Data Cloud credential and can incur usage charges.",
+      "Each finished video has one target language. A revision creates a new task linked to the source task.",
+      "Static inspection only; no dependency installation, rendering or paid endpoint execution performed."
+    ],
+    "provider_scope": [
+      "acedatacloud"
+    ],
+    "model_binding": "provider-specific production workflow; discovery only"
+  },
+  {
     "id": "artokun--comfyui-core",
     "name": "comfyui-core",
     "kind": "workflow-skill",

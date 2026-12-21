@@ -34,7 +34,7 @@ def generate() -> None:
         lines.append(f"| `{m['id']}` | [{m['family']}](models/{m['family']}.md) | {m['release_date'] or 'Unverified'} ({m['release_date_kind']}) | {m['runtime']} | {'; '.join(m['novel_abilities'])} |")
     lines += ['', 'Use `python3 scripts/avs.py show <id>` for complete constraints, endpoint identifiers, evidence and explicit unsupported modes. Provider schemas must be rechecked before execution.']
     emit('docs/model-index.md', '\n'.join(lines))
-    lines = ['# Curated upstream skill paths', '', '193 pinned paths from 41 repositories. These are linked, not vendored or runtime-certified. Mirrors and platform-specific duplicates were reduced; this is not a claim of exhaustive internet coverage.', '', 'Use the CLI for family/capability retrieval. A missing license is not permission to copy a skill.']
+    lines = ['# Curated upstream skill paths', '', f"{data['manifest']['counts']['upstream_skill_paths']} pinned paths from {data['manifest']['counts']['skill_repositories']} repositories. These are linked, not vendored or runtime-certified. Mirrors and platform-specific duplicates were reduced; this is not a claim of exhaustive internet coverage.', '', 'Use the CLI for family/capability retrieval. A missing license is not permission to copy a skill."]
     for tier in ('core', 'supporting', 'review-required'):
         lines += ['', '## ' + tier.replace('-', ' ').title(), '', '| Skill card | Focus | Portability | Repository license |', '| --- | --- | --- | --- |']
         for s in (x for x in skills if x['curation_tier'] == tier):

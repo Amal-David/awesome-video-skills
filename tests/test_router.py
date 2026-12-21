@@ -62,6 +62,14 @@ class RouterTests(unittest.TestCase):
         self.assertEqual(avs.search('seedance-2-5-byteplus', self.catalog)[0]['id'], 'seedance-2-5-byteplus')
         self.assertEqual(avs.search('', self.catalog), [])
 
+    def test_maestro_is_searchable_without_creating_a_model_surface(self):
+        skill_id = 'acedatacloud--maestro-video'
+        rows = avs.search(skill_id, self.catalog, kind='skills')
+        self.assertEqual(rows[0]['id'], skill_id)
+        self.assertEqual(rows[0]['evidence'], 'path-and-metadata-inspected')
+        with self.assertRaises(ValueError):
+            self.route(task='generate', model='maestro')
+
     def test_local_media_filter(self):
         result = self.route(task='generate', media_local_only=True)
         self.assertTrue(result['candidates'])
